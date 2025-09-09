@@ -30,19 +30,22 @@ Tools used for this project are:
 ## Configuration
 
 
-<api-test>-project/
-|- data/ - Directory with test data 
-|- helpers/ - Directory with helper or utils
-|- node_modules/ 
-|- reports/ - HTML report file
-|- tests/ - Directory with tests
-| - .env - environment settings
-| - Dockerfile
-| - jest.config
-| - package.json
-| - Readme
-| - testreport.html 
+## Project Structure
 
+```
+<api-test>-project/
+├─ data/ # Directory with test data
+├─ helpers/ # Directory with helper functions or utilities
+├─ node_modules/ # Installed dependencies
+├─ reports/ # Generated HTML reports
+├─ tests/ # Test files
+├─ .env # Environment settings
+├─ Dockerfile # Docker configuration
+├─ jest.config.js # Jest configuration
+├─ package.json # Project dependencies and scripts
+├─ README.md # Project documentation
+└─ testreport.html # Jest HTML report output
+```
 
 ## How to run tests (local environment)
 Tests can be ran using one of the following commands:  
