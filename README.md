@@ -49,11 +49,11 @@ Tests can be ran using one of the following commands:
 
 ## Run the whole suite
 
-- npm run jest tests
+- npm jest tests
 
 ## Run a single test case
 
-- npm run jest tests/symbols.spec.js 
+- npm jest tests/symbols.spec.js 
 
 ## How to run tests (docker)
 
