@@ -30,7 +30,7 @@ Tools used for this project are:
 ## Configuration
 
 
-<api-test>-project/
+<api-project/>
 |- data/ - Directory with test data 
 |- helpers/ - Directory with helper or utils
 |- node_modules/ 
@@ -41,7 +41,7 @@ Tools used for this project are:
 | - jest.config
 | - package.json
 | - Readme
-| - testreport.html 
+| - testreport.html - template report file
 
 
 ## How to run tests (local environment)
@@ -60,7 +60,6 @@ Tests can be ran using one of the following commands:
 - docker run --rm -v ${PWD}/reports:/app/reports jest-tests   
 
 After running, the Jest HTML report will be available in your local ./reports folder 
-
 
 By default, this will run the whole test suite. If you want to change this behavior, feel free to modify docker-compose.yml or to run the container through the command line 
 
