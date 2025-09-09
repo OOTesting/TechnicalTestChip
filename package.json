@@ -1,0 +1,23 @@
+{
+  "name": "technicalchiptest",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cross-env NODE_ENV=test jest",
+    "test:ci": "cross-env CI=true jest --runInBand",
+    "ci": "npm run test:ci && echo 'HTML report available at reports/test-report.html'"
+  },
+  "keywords": [],
+  "author": "Ouwpele O",
+  "license": "ISC",
+  "devDependencies": {
+    "cross-env": "^10.0.0",
+    "jest": "^30.1.3",
+    "jest-html-reporter": "^4.3.0",
+    "supertest": "^7.1.4"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2"
+  }
+}
