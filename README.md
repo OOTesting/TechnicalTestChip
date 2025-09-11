@@ -17,7 +17,7 @@ Tools used for this project are:
 - VS Code (or any code editor)
 - Jest → Test runner
 - Supertest → API testing [npm install --save-dev jest supertest - will install both supertest and jest]
-- Jest HTML Reporter for test reports [npm install --save-dev jest jest-html-reporter]
+- Jest HTML Reporter for test reports [npm install --save-dev jest-html-reporter]
 - cross-env  → small app that sets environment variables on all platforms [npm install --save-dev cross-env. Update the     package.json 
 
     "scripts": {
