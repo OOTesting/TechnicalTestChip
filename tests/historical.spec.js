@@ -1,4 +1,3 @@
-// In your test file (e.g., tests/historical.spec.js)
 const env = process.env.NODE_ENV || "test";
 require("dotenv").config({ path: `./.env.${env}` });
 const { api } = require("../helpers/request");
