@@ -1,6 +1,6 @@
 # JS API project
 
-This is a technical test for chip, a project for automated API testing with JS + Supertest + Jest for the  [Realtime exchanges] API.   
+This is a technical test for chip, a project for automated API testing with JS + Supertest + Jest for the  [Realtime exchanges -https://exchangeratesapi.io/] API.   
 
 Tools used for this project are: 
 
@@ -9,6 +9,7 @@ Tools used for this project are:
 - Jest
 - Docker
 - cross-env
+- dotenv
 
 ## Installation
 
@@ -22,6 +23,9 @@ Tools used for this project are:
     "scripts": {
         "test": "cross-env NODE_ENV=test jest"
 }
+
+  Also create a .env.test file and place the API key value as - EXCHANGE_API_KEY=fdfsdfsdsdfsdf435235
+
 ]
  - dotenv → install dotenv into environment [npm install dotenv]
 
@@ -29,20 +33,20 @@ Tools used for this project are:
 
 ## Configuration
 
-'''
+```
 <api-test>-project/
 |- data/ - Directory with test data 
 |- helpers/ - Directory with helper or utils
 |- node_modules/ 
 |- reports/ - HTML report file
 |- tests/ - Directory with tests
-| - .env - environment settings
+| - .env.test  - Specific environment settings (API key is obtained from https://exchangeratesapi.io/)
 | - Dockerfile
 | - jest.config
 | - package.json
 | - Readme
 | - testreport.html 
-'''
+```
 
 ## How to run tests (local environment)
 Tests can be ran using one of the following commands:  
