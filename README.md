@@ -29,7 +29,7 @@ Tools used for this project are:
 
 ## Configuration
 
-
+'''
 <api-test>-project/
 |- data/ - Directory with test data 
 |- helpers/ - Directory with helper or utils
@@ -42,7 +42,7 @@ Tools used for this project are:
 | - package.json
 | - Readme
 | - testreport.html 
-
+'''
 
 ## How to run tests (local environment)
 Tests can be ran using one of the following commands:  
