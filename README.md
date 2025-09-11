@@ -30,7 +30,7 @@ Tools used for this project are:
 ## Configuration
 
 
-<api-project/>
+<api-test>-project/
 |- data/ - Directory with test data 
 |- helpers/ - Directory with helper or utils
 |- node_modules/ 
@@ -41,7 +41,7 @@ Tools used for this project are:
 | - jest.config
 | - package.json
 | - Readme
-| - testreport.html - template report file
+| - testreport.html 
 
 
 ## How to run tests (local environment)
