@@ -24,10 +24,34 @@ describe("Exchange Rates API - Symbols Endpoint", () => {
     expectValidRatesResponse(res);
 
      
+ // Check that the random currency name match from the list of named currencies
+const currencyNames = Object.values(res.body.symbols);
+randomCurrencyNames.forEach(currencyName => {
+  expect(currencyNames).toContain(currencyName);
+});
+});
+
+test("Return both the name and the currency codes", async () => {
+    const res = await api()
+      .get("/symbols")
+      .query({ access_key: apiKey });
+
+    const randomCurrencyNames = getTwoRandomCurrenciesWithNames();
+    
+    //Log the response 
+    logResponse(res);
+      
+    //Run common assertions 
+    expectValidRatesResponse(res);
+
+     
  // Check that the random currency name match 
 const currencyNames = Object.values(res.body.symbols);
 randomCurrencyNames.forEach(currencyName => {
   expect(currencyNames).toContain(currencyName);
 });
 });
+
+
+
 });

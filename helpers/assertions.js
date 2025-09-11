@@ -4,4 +4,8 @@ function expectValidRatesResponse(res) {
   expect(res.body).toHaveProperty("success", true)
 }
 
-module.exports = { expectValidRatesResponse };
+function expectInvalidRatesResponse(res) {
+   expect(res.body).toHaveProperty("error")
+}
+
+module.exports = { expectValidRatesResponse, expectInvalidRatesResponse };

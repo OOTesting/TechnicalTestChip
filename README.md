@@ -17,10 +17,10 @@ Tools used for this project are:
 - Jest → Test runner
 - Supertest → API testing [npm install --save-dev jest supertest - will install both supertest and jest]
 - Jest HTML Reporter for test reports [npm install --save-dev jest jest-html-reporter]
-- cross-env  → small app that sets environment variables on all platforms [npm install --save-dev cross-env. Update the package.json 
+- cross-env  → small app that sets environment variables on all platforms [npm install --save-dev cross-env. Update the     package.json 
 
     "scripts": {
-  "test": "cross-env NODE_ENV=test jest"
+        "test": "cross-env NODE_ENV=test jest"
 }
 ]
  - dotenv → install dotenv into environment [npm install dotenv]
@@ -49,17 +49,17 @@ Tests can be ran using one of the following commands:
 
 ## Run the whole suite
 
-- npm jest tests
+- npm tests
 
 ## Run a single test case
 
-- npm jest tests/symbols.spec.js 
+- npm test -- tests/currentxchange.spec.js
 
 ## How to run tests (docker)
 
 - docker run --rm -v ${PWD}/reports:/app/reports jest-tests   
 
-After running, the Jest HTML report will be available in your local ./reports folder 
+After running, the Jest HTML report will be available in your local ./reports folder in all instances
 
 By default, this will run the whole test suite. If you want to change this behavior, feel free to modify docker-compose.yml or to run the container through the command line 
 
