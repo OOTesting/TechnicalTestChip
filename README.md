@@ -4,7 +4,7 @@ This is a technical test for chip, a project for automated API testing with JS +
 
 Tools used for this project are: 
 
-- Node.JS: 
+- Node.JS 
 - Supertest
 - Jest
 - Docker
@@ -45,8 +45,12 @@ Tools used for this project are:
 | - jest.config
 | - package.json
 | - Readme
+| - Jenkins 
+| - .github/  - Directory with yaml file for ithub actions [WIP]
 | - testreport.html 
 ```
+
+
 
 ## How to run tests (local environment)
 Tests can be ran using one of the following commands:  

@@ -14,7 +14,7 @@ COPY . .
 ENV BASE_URL=https://api.exchangeratesapi.io/v1/
 
 # Run Jest tests and generate jest-html-reporter output
-CMD ["sh", "-c", "mkdir -p /app/reports && npm test && echo 'HTML report available at /app/reports/test-report.html'"]
+CMD ["sh", "-c", "mkdir -p /app/reports && npm test"]
 
 
 
